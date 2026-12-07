@@ -1,7 +1,7 @@
 #chapter 03_05
 #Dictionary
 #最も多く使用
-#Dictionary資料(順番 X, Key 中腹 X, 修正 O, 削除 O)
+#Dictionary資料(順番 X, Key 重複 X, 修正 O, 削除 O)
 
 #宣言
 a = {'name' : 'Kim', 'phone' : '080-3333-7777', 'birth' : '000505'}
