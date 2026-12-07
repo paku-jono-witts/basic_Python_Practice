@@ -4,8 +4,8 @@
 str1 = "Python"
 bool = True
 str2 = 'Anaconda'
-float = 10.0 # 10 == 10.0
-int = 7
+float_v = 10.0 # 10 == 10.0
+int_v = 7
 list = [str1, str2]
 dict = {
     "name" : "Machine Learning",
@@ -18,8 +18,8 @@ set = {3, 5, 7}
 print(type(str1))
 print(type(bool))
 print(type(str2))
-print(type(float))
-print(type(int))
+print(type(float_v))
+print(type(int_v))
 print(type(dict))
 print(type(tuple))
 print(type(set))
@@ -63,3 +63,38 @@ print(">>>>>*")
 print("i1 * i2 = ", i1 * i2)
 print("f1 * f2 = ", f1 * f2)
 print("big_int1 * big_int2 = ", big_int1 * big_int2)
+print()
+
+#型変換実習
+a = 3. # 3.0 float
+b = 6  # 6 int
+c = .7 # 0.7 float
+d = 12.7 # float
+
+# タイプ出力
+
+print(type(a), type(b), type(c), type(d))
+
+#型変換
+print(float(b))
+print(int(c))
+print(int(d))
+print(int(True)) # True = 1, False = 0
+print(float(False)) # float Flase = 0.0
+print(complex(3))
+print(complex('3')) # 文字型　→　数字型
+print(complex(False))
+print()
+
+print(abs(-7))
+x, y = divmod(100,8)
+print(x,y)
+print(pow(5,3), 5 ** 3)
+
+# 外部 Module
+import math
+
+print(math.ceil(5.1)) # 5以上の数の中で最小の整数
+print(math.pi)
+
+
