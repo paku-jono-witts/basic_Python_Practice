@@ -14,3 +14,4 @@ print(type(sys.path))
 # print(test_module.power(10, 3))
 
 import chapter06_02
+
